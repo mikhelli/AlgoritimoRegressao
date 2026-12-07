@@ -1,4 +1,4 @@
-# Regressão e Previsão de Temperatura (`temps`)
+# Regressão e Previsão de Temperatura 
 
 Projeto acadêmico de Machine Learning aplicado a um problema de regressão sobre o dataset `temps`, avaliando pré-processamento sem vazamento de dados, estabilidade em validação cruzada, controle de *overfitting* via `GridSearchCV` e experimentos com variáveis adicionais.
 
